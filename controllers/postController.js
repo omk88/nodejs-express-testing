@@ -56,7 +56,7 @@ export const createPost = (req, res, next) => {
     };
 
     posts.push(newPost);
-    res.status(201).json(newPost);
+    res.status(201).json(posts);
 }
 
 // @desc    Update a post
